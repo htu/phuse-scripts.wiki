@@ -1,4 +1,4 @@
-{| style="font-size:8px;" border="0" style="width:80%;max-width:800px;"
+{| class="wikitable" style="text-align:center; width:200px; height:200px;"
 |+ Standard Script Index Page
 ! Name 
 ! Title 
