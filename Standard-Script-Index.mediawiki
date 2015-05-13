@@ -1,6 +1,4 @@
-{{RightTOC}}
-
-{| colspan="6" style="font-size:8px;" border="0" style="width:80%;max-width:800px;"
+{| style="font-size:8px;" border="0" style="width:80%;max-width:800px;"
 |+ Standard Script Index Page
 ! Name 
 ! Title 
