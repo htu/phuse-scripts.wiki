@@ -1,6 +1,7 @@
 {{RightTOC}}
 
 {| border="0" class="wikitable sortable"
+|+style="font-size:8px;"
 |+ Standard Script Index Page
 ! Name 
 ! Title 
