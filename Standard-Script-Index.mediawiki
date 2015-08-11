@@ -1,4 +1,4 @@
-<h1>Scroll left/right to see all columns</h1>
+<h3>Scroll left/right to see all columns</h3>
 
 {| class="wikitable" style="font-size:8px;"
 |+ Standard Script Index Page
