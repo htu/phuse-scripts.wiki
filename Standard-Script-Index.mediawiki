@@ -1,3 +1,5 @@
+Scroll left/right to see all columns
+
 {| class="wikitable" style="font-size:8px;"
 |+ Standard Script Index Page
 ! Name 
