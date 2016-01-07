@@ -1,6 +1,6 @@
 ## Introduction
 
-Welcome to the phuse-scripts repository site. This site hosts standard scripts for data transformations and analyses across and/or within a therapeutic area and exploratory analysis. The goal will be to begin the process of standardizing analyses across the industry, but also include examples of what can be done with a standardized data set. This will be an interactive session using online wiki to create and add input that can be shared openly between industry and regulatory.
+Welcome to the phuse-scripts repository. This site hosts standard scripts for data transformations and analyses across and/or within a therapeutic area and exploratory analysis. Our goal is to standardize analyses across the industry, but also include examples of what can be done with a standardized data set. We aim to establish this repository as the place to collaborate and share between industry and regulators.
 
 In general, we used MIT license with the contributors agree to the User Agreement.
 
@@ -19,17 +19,7 @@ This site provides a collaborative development environment for scripts  for anal
 
 We are following the MIT license with contributors accepting [this agreement](http://www.phusewiki.org/wiki/index.php?title=SS_15591982_1_UKGROUPS_Harmony_Individual_Contributor_License_AgreementDOC).
 
-
 ## Useful Links
 
-* [Google Code](http://code.google.com/)
-| [Getting Started with Google Code](http://code.google.com/p/support/wiki/GettingStarted)
-| [Google Code FAQ](http://code.google.com/p/support/wiki/FAQ)
-| [How to apply a patch in Google Code](http://www.phusewiki.org/wiki/images/9/93/How_to_apply_a_path_in_Google_Code.pdf)
-* [TortoiseSVN](http://tortoisesvn.net/)
-| [How to install TortoiseSVN on Windows Platform](http://www.prosvn.org/download/TortoiseSVN%20-%20Installation%20EN.pdf)
-| [Practical guide to subversion on Windows with TortoiseSVN](http://www.shokhirev.com/nikolai/programs/SVN/svn.html)
-| [How to Install TortoiseSVN and Make Your First Repository Change](http://blogs.wandisco.com/2011/10/17/how-to-install-tortoisesvn-and-make-your-first-repository-change/)
-| [How to install and get started with SVN (Subversion) on Windows](http://wpcandy.com/teaches/how-to-install-and-get-started-with-subversion-on-windows/#.UOkAneSOm8A)
-| [TortoiseSVN FAQ](http://tortoisesvn.tigris.org/faq.html)
-| [TortoiseSVN A Subversion client for Windows](http://tortoisesvn.net/docs/release/TortoiseSVN_en/index.html)
+* [Git Workflows - "Centralized" is a good starting point](https://www.atlassian.com/git/tutorials/comparing-workflows/centralized-workflow)
+* [GitHub Client](https://help.github.com/articles/set-up-git/)
