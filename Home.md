@@ -1,6 +1,6 @@
 ## Introduction
 
-Welcome to the phuse-scripts repository. This site hosts standard scripts for data transformations and analyses across and/or within a therapeutic area and exploratory analysis. Our goal is to standardize analyses across the industry, but also include examples of what can be done with a standardized data set. We aim to establish this repository as the place to collaborate and share between industry and regulators.
+Welcome to the CSS/PhUSE repository. This site hosts standard scripts for data transformations and analyses across and within a therapeutic area, as well as for exploratory analyses. Our goal is to standardize analyses and code across the industry, and to provide other examples of how our industry can build upon standardized data sets. We aim to establish this repository as the place to collaborate and share between industry and regulators.
 
 WE use an [MIT license](https://en.wikipedia.org/wiki/MIT_License) and contributors agree to the User Agreement.
 
