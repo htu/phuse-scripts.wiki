@@ -21,7 +21,7 @@ The two main projects within this working group are:
 
 [PhUSE publish Final White Papers on their web site](http://www.phuse.eu/publications.aspx).
 
-The working group publish scripts on this GitHub site. Our 2016 goal is to publish R and SAS scripts that unlock the standard analyses that the [White Paper on Central Tendency](http://www.phusewiki.org/wiki/images/4/48/CSS_WhitePaper_CentralTendency_v1.0.pdf) (**WPCT**) specifies.
+The working group publish scripts on this GitHub site. **Our 2016 goal** is to publish R and SAS scripts that unlock the standard analyses that the [White Paper on Central Tendency](http://www.phusewiki.org/wiki/images/4/48/CSS_WhitePaper_CentralTendency_v1.0.pdf) (**WPCT**) specifies.
 
 While work continues on our github folder structure, the Repository Content team is working within the [whitepapers subfolder](https://github.com/phuse-org/phuse-scripts/tree/master/whitepapers). The general structure:
 * [Guidance for WPCT Script Users and Contributors](https://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/CentralTendency-UserGuide.txt)
