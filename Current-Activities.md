@@ -1,5 +1,5 @@
 ## Updates
-* [Jan, 2016](#current_activities_as_of_january_2016)
+* [Jan, 2016](#current-activities-as-of-january-2016)
 
 ## Current Activities as of January, 2016
 The two main projects within this working group are:
