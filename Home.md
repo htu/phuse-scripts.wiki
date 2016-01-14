@@ -15,7 +15,7 @@ Here are the links to the working group at FDA/PhUSE:
 This site provides a collaborative development environment for scripts  for analysis and programming of clinical trials data. It was started by members of the Phuse/FDA Working Group 5. For more about this group see [working group home page](http://www.phusewiki.org/wiki/index.php?title=Standard_Scripts).
 
 ## Current Activities
-Please see our wiki page on [Current Activities](http://github.com/phuse-org/phuse-scripts/wiki/Current_Activities).
+Please see our wiki page on [Current Activities](http://github.com/phuse-org/phuse-scripts/wiki/Current-Activities).
 
 ## Useful Links
 
