@@ -12,7 +12,6 @@
 | []() | description | qualified | PASS X or Y tests | [Test plan]() <br/> [Test script]() <br/> [SAS log]() <br/> [Results]() |
 | []() | description | qualified | PASS X or Y tests | [Test plan]() <br/> [Test script]() <br/> [SAS log]() <br/> [Results]() |
 | []() | description | qualified | PASS X or Y tests | [Test plan]() <br/> [Test script]() <br/> [SAS log]() <br/> [Results]() |
-
 | [util_count_unique_values.sas](https://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/utilities/util_count_unique_values.sas) | Count the number of unique values in a variable | implemented | to do | TO DO |
 | [util_delete_dsets.sas](https://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/utilities/util_delete_dsets.sas) | description | Delete WORK data sets | to do | TO DO |
 | [util_get_reference_lines.sas](https://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/utilities/util_get_reference_lines.sas) | Determine normal range reference lines to include in a plot | implemented | to do | TO DO |
