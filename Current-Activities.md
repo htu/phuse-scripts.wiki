@@ -18,10 +18,10 @@ The two main projects within this working group are:
 
 * **Our 2016 goal** is to publish R and SAS scripts that unlock the standard analyses that the [White Paper on Measures of Central Tendency](http://www.phusewiki.org/wiki/images/4/48/CSS_WhitePaper_CentralTendency_v1.0.pdf) (**WPCT**) specifies.
 
-* We are working in the [whitepapers subfolder](https://github.com/phuse-org/phuse-scripts/tree/master/whitepapers), while work continues on our overall GitHub folder structure.
+* We are working in the [whitepapers subfolder](http://github.com/phuse-org/phuse-scripts/tree/master/whitepapers), while work continues on our overall GitHub folder structure.
 
 * We maintain Task Lists (to-do lists) for both:
 
-  * [Work Group 5, overall](./TODO.md)
-  * The [WPCT Standard Script Package](https://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/WPCT/TODO.md)
+  * [Work Group 5, overall](http://github.com/phuse-org/phuse-scripts/blob/master/TODO.md)
+  * The [WPCT Standard Script Package](http://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/WPCT/TODO.md)
 
