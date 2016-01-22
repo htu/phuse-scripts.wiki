@@ -8,7 +8,7 @@ The two main projects within this working group are:
 
 **White Papers:** [PhUSE publish Final White Papers on their web site](http://www.phuse.eu/CSS-deliverables.aspx).
 
-**Standard Scripts:** Our working group publish [corresponding white paper scripts on this GitHub site](https://github.com/phuse-org/phuse-scripts/tree/master/whitepapers).
+**Standard Scripts:** Our working group publish [corresponding scripts here on GitHub](https://github.com/phuse-org/phuse-scripts/tree/master/whitepapers).
 
 ## Updates
 
