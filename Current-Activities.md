@@ -20,6 +20,8 @@ The two main projects within this working group are:
 
 * We are working in the [whitepapers subfolder](https://github.com/phuse-org/phuse-scripts/tree/master/whitepapers), while work continues on our overall GitHub folder structure.
 
-* We maintain to-do lists for both:
-  * [Work Group 5, overall](https://github.com/phuse-org/phuse-scripts)
+* We maintain Task Lists (to-do lists) for both:
+
+  * [Work Group 5, overall](./TODO.md)
   * The [WPCT Standard Script Package](https://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/WPCT/TODO.md)
+
