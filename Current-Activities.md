@@ -24,4 +24,5 @@ The two main projects within this working group are:
 
   * [Work Group 5, overall](http://github.com/phuse-org/phuse-scripts/blob/master/TODO.md)
   * The [WPCT Standard Script Package](http://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/WPCT/TODO.md)
+  * Users & Contributors alike should read our [WPCT Guide](http://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/CentralTendency-UserGuide.md) to learn more about the scripts, programming guidelines, etc.
 
