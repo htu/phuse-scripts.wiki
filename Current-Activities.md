@@ -13,6 +13,7 @@ The two main projects within this working group are:
 ## Updates
 
 * [Jan, 2016](#current-activities-as-of-january-2016)
+* [Feb, 2016](#current-activities-as-of-february-2016)
 
 ## Current Activities as of January, 2016
 
@@ -25,4 +26,12 @@ The two main projects within this working group are:
   * [Working Group 5, overall](http://github.com/phuse-org/phuse-scripts/blob/master/TODO.md)
   * The [WPCT Standard Script Package](http://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/WPCT/TODO.md)
   * Users & Contributors alike should read our [WPCT Guide](http://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/CentralTendency-UserGuide.md) to learn more about the scripts, programming guidelines, etc.
+
+## Current Activities as of February, 2016
+
+**Status**
+* one
+  * a
+
+**Activities**
 
