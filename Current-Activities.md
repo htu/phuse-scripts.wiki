@@ -8,7 +8,7 @@ The two main projects within this working group are:
 
 **White Papers:** [PhUSE publish Final White Papers on their web site](http://www.phuse.eu/CSS-deliverables.aspx).
 
-**Standard Scripts:** Our working group publish [corresponding scripts here on GitHub](https://github.com/phuse-org/phuse-scripts/tree/master/whitepapers).
+**Standard Scripts:** Our working group publish [corresponding scripts here on GitHub](http://github.com/phuse-org/phuse-scripts/tree/master/whitepapers).
 
 ## Updates
 
@@ -33,7 +33,7 @@ The two main projects within this working group are:
 * SAS scripts for the Central Tendency (**WPCT**) package are now in the repository
   * Figures 7.1 - 7.3 are intended for single-study databases
   * Figures 7.6 - 7.8 are intended for multiple-study, integrated summaries
-* See our WPCT task list, above
+* See our [WPCT Standard Script Package](http://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/WPCT/TODO.md)
 
 **Activities**
 * Preparation for PhUSE CSS 2016 continues
