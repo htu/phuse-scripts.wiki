@@ -30,8 +30,12 @@ The two main projects within this working group are:
 ## Current Activities as of February, 2016
 
 **Status**
-* one
-  * a
+* SAS scripts for the Central Tendency (**WPCT**) package are now in the repository
+  * Figures 7.1 - 7.3 are intended for single-study databases
+  * Figures 7.6 - 7.8 are intended for multiple-study, integrated summaries
+* See our WPCT task list, above
 
 **Activities**
-
+* Preparation for PhUSE CSS 2016 continues
+  * Preparing GitHub exercises
+  * Continuing with R script development
