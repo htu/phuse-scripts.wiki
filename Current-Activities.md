@@ -12,8 +12,22 @@ The two main projects within this working group are:
 
 ## Updates
 
-* [Jan, 2016](#current-activities-as-of-january-2016)
 * [Feb, 2016](#current-activities-as-of-february-2016)
+* [Jan, 2016](#current-activities-as-of-january-2016)
+
+## Current Activities as of February, 2016
+
+**Status**
+* SAS scripts for the Central Tendency (**WPCT**) package are now in the repository
+  * Figures 7.1 - 7.3 are intended for single-study databases
+  * Figures 7.6 - 7.8 are intended for multiple-study, integrated summaries
+* See our [WPCT Standard Script Package](http://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/WPCT/TODO.md)
+* R scripts for the WPCT Figures 7.1 and 7.2 are in the repository
+
+**Activities**
+* Preparation for PhUSE CSS 2016 continues
+  * Preparing GitHub exercises
+  * Continuing with R script development
 
 ## Current Activities as of January, 2016
 
@@ -26,16 +40,3 @@ The two main projects within this working group are:
   * [Working Group 5, overall](http://github.com/phuse-org/phuse-scripts/blob/master/TODO.md)
   * The [WPCT Standard Script Package](http://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/WPCT/TODO.md)
   * Users & Contributors alike should read our [WPCT Guide](http://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/CentralTendency-UserGuide.md) to learn more about the scripts, programming guidelines, etc.
-
-## Current Activities as of February, 2016
-
-**Status**
-* SAS scripts for the Central Tendency (**WPCT**) package are now in the repository
-  * Figures 7.1 - 7.3 are intended for single-study databases
-  * Figures 7.6 - 7.8 are intended for multiple-study, integrated summaries
-* See our [WPCT Standard Script Package](http://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/WPCT/TODO.md)
-
-**Activities**
-* Preparation for PhUSE CSS 2016 continues
-  * Preparing GitHub exercises
-  * Continuing with R script development
