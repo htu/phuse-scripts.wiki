@@ -20,4 +20,5 @@ Please see our wiki page on [Current Activities](http://github.com/phuse-org/phu
 ## Useful Links
 
 * [Git Workflows - "Centralized" is a good starting point](https://www.atlassian.com/git/tutorials/comparing-workflows/centralized-workflow)
+* [GitHub Workflow - a GitHub Guide](https://guides.github.com/introduction/flow/index.html)
 * [GitHub Client](https://help.github.com/articles/set-up-git/)
