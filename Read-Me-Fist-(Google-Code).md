@@ -7,7 +7,9 @@ Welcome to the phuse-scripts Google Code site.
 
 ##Details
 
-This site provides a collaborative development environment for scripts  for analysis and programming of clinical trials data. It was started by members of the Phuse/FDA Working Group 5. For more about this group see [Development of Standard Scripts for Analysis and Programming](http://www.phusewiki.org/wiki/index.php?title=Development_of_Standard_Scripts_for_Analysis_and_Programming).
+This site provides a collaborative development environment for scripts  for analysis and programming of clinical trials data. It was started by members of the Phuse/FDA Working Group 5. For more about this group see 
+* [Old Development of Standard Scripts for Analysis and Programming](http://www.phusewiki.org/wiki/index.php?title=Development_of_Standard_Scripts_for_Analysis_and_Programming)
+* [New Working Group Page](http://www.phusewiki.org/wiki/index.php?title=Standard_Scripts). 
 
 *Note:* Code on this site is by definition 'under development'.
 
