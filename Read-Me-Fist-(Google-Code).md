@@ -18,7 +18,7 @@ We are following the MIT license with contributors accepting [License Agreement]
 
 ##Useful Links
 
-* [Google Code](http://code.google.com/)
+* [Google Code](http://code.google.com/)[[Archived](https://code.google.com/archive/p/phuse-scripts/)]
 * [Getting Started with Google Code](http://code.google.com/p/support/wiki/GettingStarted)
 * [Google Code FAQ](http://code.google.com/p/support/wiki/FAQ)  
 * [How to apply a patch in Google Code](http://www.phusewiki.org/wiki/images/9/93/How_to_apply_a_path_in_Google_Code.pdf)
