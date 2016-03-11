@@ -139,12 +139,12 @@
 |  
 |-
 | [https://github.com/phuse-org/phuse-scripts/tree/master/tested/SAS/AE/ae_oncology_v1upd.sas ae_oncology_v1upd.sas] 
-|  
-|  
-|  
-|  () 
-|  
-|  
+| AE Toxicity Analysis Panel 
+| [https://github.com/phuse-org/phuse-scripts/blob/master/tested/SAS/SpecDocs/Analysis%20Panel%20Instructions.doc FDA JumpStart] 
+| Analysis(TFL) 
+| SAS (9.2.x, 9.4.x) 
+| AE, Toxicity 
+| T 
 |-
 | [https://github.com/phuse-org/phuse-scripts/tree/master/whitepapers/scriptathons/ae/ae_pref.sas ae_pref.sas] 
 | AE Table of Preferred Terms 
@@ -211,12 +211,12 @@
 | Contributed 
 |-
 | [https://github.com/phuse-org/phuse-scripts/tree/master/tested/SAS/DM/demographics_v1.sas demographics_v1.sas] 
-|  
-|  
-|  
-|  () 
-|  
-|  
+| Demographic Analysis Panel 
+| [https://github.com/phuse-org/phuse-scripts/blob/master/tested/SAS/SpecDocs/Analysis%20Panel%20Instructions.doc FDA JumpStart] 
+| Analysis(TFL) 
+| SAS (9.2.x, 9.4.x) 
+| DM, Demographic 
+| T 
 |-
 | [https://github.com/phuse-org/phuse-scripts/tree/master/whitepapers/scriptathons/demographics/discontinuation.sas discontinuation.sas] 
 | Reason for Discontinuation 
