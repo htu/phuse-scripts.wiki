@@ -131,12 +131,12 @@
 | Contributed 
 |-
 | [https://github.com/phuse-org/phuse-scripts/tree/master/tested/SAS/MedDRA/ae_meddra_w_flag_generation_v1.sas ae_meddra_w_flag_generation_v1.sas] 
-|  
-|  
-|  
-|  () 
-|  
-|  
+| MedDRA at a Glance Analysis Panel 
+| [https://github.com/phuse-org/phuse-scripts/blob/master/tested/SAS/SpecDocs/Analysis%20Panel%20Instructions.doc FDA JumpStart] 
+| Analysis(TFL) 
+| SAS (9.2.x, 9.4.x) 
+| MedDRA, MedDRA at a Glance 
+| T 
 |-
 | [https://github.com/phuse-org/phuse-scripts/tree/master/tested/SAS/AE/ae_oncology_v1upd.sas ae_oncology_v1upd.sas] 
 | AE Toxicity Analysis Panel 
@@ -163,12 +163,12 @@
 | Contributed 
 |-
 | [https://github.com/phuse-org/phuse-scripts/tree/master/tested/SAS/AE/ae_v1upd.sas ae_v1upd.sas] 
-|  
-|  
-|  
-|  () 
-|  
-|  
+| AE Severity Analysis Panel 
+| [https://github.com/phuse-org/phuse-scripts/blob/master/tested/SAS/SpecDocs/Analysis%20Panel%20Instructions.doc FDA JumpStart] 
+| analysis(TFL) 
+| SAS (9.2.x, 9.4.x) 
+| AE, Severity 
+| T 
 |-
 | [https://github.com/phuse-org/phuse-scripts/tree/master/whitepapers/scriptathons/central/box_chg_time.Rnw box_chg_time.Rnw] 
 | Boxplot of change from baseline vs time 
@@ -251,28 +251,28 @@
 | Contributed 
 |-
 | [https://github.com/phuse-org/phuse-scripts/tree/master/tested/SAS/DS/disposition_v2.sas disposition_v2.sas] 
-|  
-|  
-|  
-|  () 
-|  
-|  
+| Disposition Analysis Panel 
+| [https://github.com/phuse-org/phuse-scripts/blob/master/tested/SAS/SpecDocs/Analysis%20Panel%20Instructions.doc FDA JumpStart] 
+| Analysis(TFL) 
+| SAS (9.2.x, 9.4.x) 
+| DS, Disposition 
+| T 
 |-
 | [https://github.com/phuse-org/phuse-scripts/tree/master/tested/SAS/EX/exposure_v1.sas exposure_v1.sas] 
-|  
-|  
-|  
-|  () 
-|  
-|  
+| Exposure Panel Analysis 
+| [https://github.com/phuse-org/phuse-scripts/blob/master/tested/SAS/SpecDocs/Analysis%20Panel%20Instructions.doc FDA JumpStart] 
+| Analysis(TFL) 
+| SAS (9.2.x, 9.4.x) 
+| EX, Exposure 
+| T 
 |-
 | [https://github.com/phuse-org/phuse-scripts/tree/master/tested/SAS/LB/liver_v2.sas liver_v2.sas] 
-|  
-|  
-|  
-|  () 
-|  
-|  
+| Liver Lab Panel Analysis 
+| [https://github.com/phuse-org/phuse-scripts/blob/master/tested/SAS/SpecDocs/Analysis%20Panel%20Instructions.doc FDA JumpStart] 
+| Analysis(TFL) 
+| SAS (9.2.x, 9.4.x) 
+| LB, Liver Lab 
+| T 
 |-
 | [https://github.com/phuse-org/phuse-scripts/tree/master/whitepapers/scriptathons/central/mean_time.sas mean_time.sas] 
 | Mean time plot 
