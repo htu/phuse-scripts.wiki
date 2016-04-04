@@ -28,3 +28,4 @@ We are following the MIT license with contributors accepting [License Agreement]
 * [How to install and get started with SVN (Subversion) on Windows](http://wpcandy.com/teaches/how-to-install-and-get-started-with-subversion-on-windows/#.UOkAneSOm8A) 
 * [TortoiseSVN FAQ](http://tortoisesvn.tigris.org/faq.html) 
 * [TortoiseSVN A Subversion client for Windows](http://tortoisesvn.net/docs/release/TortoiseSVN_en/index.html) 
+* [Github Desktop](https://desktop.github.com/)
