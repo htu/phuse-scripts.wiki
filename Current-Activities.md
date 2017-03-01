@@ -12,8 +12,13 @@ The two main projects within this working group are:
 
 ## Updates
 
+* [Mar, 2017](#current-activities-as-of-march-2017)
 * [Feb, 2016](#current-activities-as-of-february-2016)
 * [Jan, 2016](#current-activities-as-of-january-2016)
+
+## Current Activities as of March, 2017
+* Central Tendencies White paper Scripts, Validation has been completed
+* Next Target Delivery is the Central Tendencies Shifts
 
 ## Current Activities as of February, 2016
 
