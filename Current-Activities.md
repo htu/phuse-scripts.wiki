@@ -18,7 +18,7 @@ The two main projects within this working group are:
 
 ## Current Activities as of March, 2017
 * Central Tendencies White paper Scripts, Validation has been completed
-  * * See our [WPCT Standard Script Package](http://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/WPCT/TODO.md)
+  * See Completed Scripts and Specifications for [WPCT Standard Script Package](https://github.com/phuse-org/phuse-scripts/blob/master/whitepapers/WPCT/TODO.md#wpct-figures--scripts-with-qualification-details)
 * Next Target Delivery is the Central Tendencies Shifts
 
 ## Current Activities as of February, 2016
