@@ -1,4 +1,4 @@
-# Index of JumpStart Scripts
+# Index of Quick Start Scripts
 
 
 | Script | Target | Stage | Release Time
