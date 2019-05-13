@@ -16,6 +16,7 @@ This site provides a collaborative development environment for scripts  for anal
 
 ## Current Activities
 Please see our wiki page on [Current Activities](http://github.com/phuse-org/phuse-scripts/wiki/Current-Activities).
+See here for [R scripting concepts]
 
 ## Useful Links
 
