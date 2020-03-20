@@ -2,9 +2,9 @@
 
 The two main projects within this working group are:
 
-* [Analysis and Display White Papers](http://www.phusewiki.org/wiki/index.php?title=WG5_Project_08) - Establish the standard analyses. 
+* [Analysis and Display White Papers](http://www.phusewiki.org/wiki/index.php?title=WG5_Project_08) - Establish the standard analyses (phusewiki.org page).
 
-* [Repository Content and Delivery](http://www.phusewiki.org/wiki/index.php?title=WG5_Project_02) - Deliver SAS and R scripts to produce the White Paper Analyses.
+* [Repository Content and Delivery](http://www.phusewiki.org/wiki/index.php?title=WG5_Project_02) - Deliver SAS and R scripts to produce the White Paper Analyses (phusewiki.org page).
 
 **White Papers:** [PhUSE publish Final White Papers on their web site](http://www.phuse.eu/CSS-deliverables.aspx).
 
